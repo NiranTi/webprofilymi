@@ -50,7 +50,6 @@
     '<div class="topbar">' +
       '<div class="topbar__inner">' +
         '<div class="topbar__row topbar__row--left">' +
-          /* DUMMY: nomor SK Kemenkumham & status akreditasi — ganti dengan data resmi yayasan */
           '<span class="topbar__item">' + I.shieldCheck +
             '<span class="topbar__legal-full">Legalitas: SK Kemenkumham RI No. C-125.HT.03.01-TH.2004</span>' +
             '<span class="topbar__legal-short">SK C-125.HT.03.01-TH.2004</span></span>' +
@@ -60,7 +59,6 @@
             '<span class="topbar__badge-short">Amanah &amp; Terakreditasi</span></span>' +
         '</div>' +
         '<div class="topbar__row topbar__row--right">' +
-          /* DUMMY: nomor WhatsApp resmi anti-penipuan — ganti nomor asli */
           '<span class="topbar__item topbar__warn">' + I.warn +
             '<span><span class="topbar__legal-full">Layanan </span>Anti-Penipuan: ' +
             '<b class="mobile-bold">082130359839</b> ' +
@@ -71,7 +69,6 @@
     '<header class="site-header">' +
       '<div class="site-header__inner">' +
         '<a class="brand" href="' + base + 'index.html" aria-label="Yayasan Mutiara Ilmu — Beranda">' +
-          /* DUMMY: logo — gambar/logo.png hasil potongan dari desain, ganti dengan file logo resmi (SVG/PNG) */
           '<img src="' + base + 'gambar/logo.png" alt="Logo Yayasan Mutiara Ilmu" width="44" height="44">' +
           '<span class="brand__text"><span>Yayasan</span> Mutiara Ilmu</span>' +
         '</a>' +
@@ -95,22 +92,24 @@
         '<div class="footer__col footer__col--brand" style="border:0;padding-top:0">' +
           '<div class="footer__brand"><span class="ico"><span class="only-mobile">' + I.cap + '</span><span class="only-desktop">' + I.note + '</span></span> ' +
             '<span>Yayasan Mutiara Ilmu</span></div>' +
-          /* DUMMY: deskripsi singkat & wilayah layanan */
           '<p class="footer__about">Terwujudnya insan Qurani yang beriman, bertakwa, berakhlakul karimah, cerdas, mandiri, kreatif, serta memiliki karakter Islami.</p>' +
-          /* DUMMY: nomor legalitas Kemenkumham */
           '<div class="footer__legal"><b>Legalitas Resmi Kemenkumham RI:</b>No. C-125.HT.03.01-TH.2004</div>' +
         '</div>' +
         '<div class="footer__col">' +
           '<h4 class="footer__h">Kantor Sekretariat</h4>' +
           '<ul class="footer__list">' +
-            /* DUMMY: alamat lengkap kantor sekretariat */
             '<li>Jl. Raya Laswi No. 705 Ciparay Kab. Bandung 40381</li>' +
-            /* DUMMY: tautan Google Maps */
-            '<li><a class="hl footer__link-hl" href="https://share.google/xXIMJXnkogyK0vLdP" target="_blank" rel="noopener">' + I.pin + 'Petunjuk Lokasi (Google Maps)</a></li>' +
-            /* DUMMY: nomor WhatsApp resmi */
-            '<li><a class="hl footer__link-hl" href="https://wa.me/6282130359839" target="_blank" rel="noopener">' +
-              '<span class="only-mobile">' + I.phone + '</span><span class="only-desktop">' + I.chat + '</span>' +
-              '<span><span class="hide-lg">WhatsApp Resmi: 082130359839</span><span class="show-lg">WhatsApp Resmi: 082130359839</span></span></a></li>' +
+            '<li style="margin-top:0.75rem">' +
+              '<a class="hl footer__link-hl" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.55rem 0.85rem;border-radius:0.5rem;border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.08);width:100%" href="https://share.google/xXIMJXnkogyK0vLdP" target="_blank" rel="noopener">' +
+                I.pin + '<span>Petunjuk Lokasi (Google Maps)</span>' +
+              '</a>' +
+            '</li>' +
+            '<li style="margin-top:0.5rem">' +
+              '<a class="hl footer__link-hl" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.55rem 0.85rem;border-radius:0.5rem;border:1px solid rgba(255,255,255,0.25);background:rgba(255,255,255,0.08);width:100%" href="https://wa.me/6282130359839" target="_blank" rel="noopener">' +
+                '<span class="only-mobile">' + I.phone + '</span><span class="only-desktop">' + I.chat + '</span>' +
+                '<span><span class="hide-lg">WhatsApp Resmi: 082130359839</span><span class="show-lg">WhatsApp Resmi: 082130359839</span></span>' +
+              '</a>' +
+            '</li>' +
           '</ul>' +
         '</div>' +
         '<div class="footer__col">' +
@@ -125,7 +124,6 @@
           '<h4 class="footer__h">Media &amp; Akuntabilitas</h4>' +
           '<p class="footer__about" style="margin-top:0">Ikuti dokumentasi harian santri, kajian, dan laporan keterbukaan donasi di media sosial kami:</p>' +
           '<div class="footer__social">' +
-            /* DUMMY: tautan media sosial */
             '<a href="https://www.instagram.com/mutiara.ilmu1?knvt=bXR4NndmbnU2NGF6" target="_blank" rel="noopener" aria-label="Instagram">' + I.instagram + '</a>' +
             '<a href="https://www.youtube.com/@yayasanmutiarailmumutiarai6353?si=AvsTwn6AlVMQXl2x" target="_blank" rel="noopener" aria-label="YouTube">' + I.youtube + '</a>' +
           '</div>' +
@@ -133,7 +131,6 @@
       '</div>' +
       '<div class="footer__bottom">' +
         '<span>&copy; 2026 Yayasan Mutiara Ilmu. Hak Cipta Dilindungi Undang-Undang Republik Indonesia.</span>' +
-        /* DUMMY: tautan kebijakan, laporan transparansi, dan SOP belum tersedia */
         '<nav aria-label="Tautan hukum"><a href="#">Kebijakan Privasi</a><a href="#">Laporan Transparansi</a><a href="#">SOP Lembaga</a></nav>' +
       '</div>' +
     '</footer>';

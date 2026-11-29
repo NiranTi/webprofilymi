@@ -1,6 +1,7 @@
 /* ==========================================================================
    main.js — Interaksi ringan (halaman tetap statis)
    1. Menu mobile  2. Filter kategori  3. Animasi muncul saat scroll
+   4. Proteksi konten dasar
    ========================================================================== */
 (function () {
   'use strict';
@@ -54,4 +55,45 @@
   } else {
     items.forEach(function (el) { el.classList.add('is-visible'); });
   }
+
+  /* 4. Proteksi konten dasar --------------------------------------------- */
+  // Blokir klik kanan pada gambar
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target.tagName === 'IMG') {
+      e.preventDefault();
+    }
+  });
+
+  // Blokir tarik (drag) gambar
+  document.addEventListener('dragstart', function (e) {
+    if (e.target.tagName === 'IMG') {
+      e.preventDefault();
+    }
+  });
+
+  // Buramkan layar sementara jika tombol PrintScreen / shortcut simpan ditekan
+  function blurTemporary() {
+    document.body.style.filter = 'blur(12px)';
+    document.body.style.transition = 'filter 0.15s ease';
+    setTimeout(function () {
+      document.body.style.filter = '';
+    }, 1500);
+  }
+
+  document.addEventListener('keyup', function (e) {
+    if (e.key === 'PrintScreen') {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('').catch(function () {});
+      }
+      blurTemporary();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    // Blokir Ctrl+S (Simpan halaman) dan Ctrl+U (Lihat sumber kode)
+    if ((e.ctrlKey || e.metaKey) && (e.key.toLowerCase() === 's' || e.key.toLowerCase() === 'u')) {
+      e.preventDefault();
+      blurTemporary();
+    }
+  });
 })();
