@@ -131,7 +131,7 @@
       '</div>' +
       '<div class="footer__bottom">' +
         '<span>&copy; 2026 Yayasan Mutiara Ilmu. Hak Cipta Dilindungi Undang-Undang Republik Indonesia.</span>' +
-        '<nav aria-label="Tautan hukum"><a href="#">Kebijakan Privasi</a><a href="#">Laporan Transparansi</a><a href="#">SOP Lembaga</a></nav>' +
+        // '<nav aria-label="Tautan hukum"><a href="#">Kebijakan Privasi</a><a href="#">Laporan Transparansi</a><a href="#">SOP Lembaga</a></nav>' +
       '</div>' +
     '</footer>';
 
