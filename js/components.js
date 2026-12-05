@@ -74,7 +74,7 @@
         '</a>' +
         '<nav class="nav-desktop" aria-label="Navigasi utama">' + links() + '</nav>' +
         '<div class="nav-actions">' +
-          '<a class="btn-donasi-m" href="' + base + 'pages/donasi.html">' + I.coin + 'Donasi</a>' +
+          '<a class="btn-donasi-m" href="' + base + 'pages/donasi.html">' + 'Donasi</a>' +
           '<button class="btn-burger" id="btn-burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-mobile">' + I.menu + '</button>' +
         '</div>' +
       '</div>' +
